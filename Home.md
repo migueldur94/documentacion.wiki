@@ -8,5 +8,6 @@ The target of commands are alter information from tables and the querys are retr
 - LinkedList: We use it when we are removing information is faster than ArrayList, thanks use insert by order.
 - HaspMap: We use it when we need to group the information by key.
 
+**Got it from:** https://www.baeldung.com/java-arraylist-vs-linkedlist-vs-hashmap
 
 
