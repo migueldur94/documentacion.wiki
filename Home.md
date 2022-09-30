@@ -4,7 +4,9 @@
 The target of commands are alter information from tables and the querys are retrieve information from database.
 
 ## Collections
-ArrayList: We use it when we are transport information.
-LinkedList: We use it when we are removing information is faster than ArrayList, thanks use insert by order.
-HaspMap: We use it when we need to group the information by key.
+- ArrayList: We use it when we are transport information.
+- LinkedList: We use it when we are removing information is faster than ArrayList, thanks use insert by order.
+- HaspMap: We use it when we need to group the information by key.
+
+
 
