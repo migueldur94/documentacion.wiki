@@ -1,4 +1,10 @@
 
-### Sistemas distribuidos
+### Distributed systems
 ## CQRS (Command and Query Responsibility Segregation)
-El objetivo es tener separada la responsabilidad de los comandos y las consultas.
+The target of commands are alter information from tables and the querys are retrieve information from database.
+
+## Collections
+ArrayList: We use it when we are transport information.
+LinkedList: We use it when we are removing information is faster than ArrayList, thanks use insert by order.
+HaspMap: We use it when we need to group the information by key.
+
