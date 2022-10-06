@@ -1,3 +1,1 @@
-Conceptos
-
-Android
+Tengo como objetivo ir centralizando la información que voy necesitando para las diferentes actividades, tanto de aprendizaje y trabajo.
