@@ -15,6 +15,10 @@ The target of commands are alter information from tables and the querys are retr
 
 * HashCode: Is the abstraction to get the identifier of the object.
 
+> Principles
+
+**Got it from:** https://www.autentia.com/wp-content/uploads/libros/SoftwareDesign_PrincipiosyPatrones-Autentia.pdf
+
 
 
 
