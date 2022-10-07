@@ -4,7 +4,8 @@
 
 The target of commands are alter information from tables and the querys are retrieve information from database.
 
->  Collections
+### POO
+> Collections
 * ArrayList: We use it when we are transport information.
 * LinkedList: We use it when we are removing information is faster than ArrayList, thanks use insert by order.
 * HaspMap: We use it when we need to group the information by key.
@@ -15,10 +16,19 @@ The target of commands are alter information from tables and the querys are retr
 
 * HashCode: Is the abstraction to get the identifier of the object.
 
-> Principles
+### Principles
 
 **Got it from:** https://www.autentia.com/wp-content/uploads/libros/SoftwareDesign_PrincipiosyPatrones-Autentia.pdf
 
+### Spring
+> Spring Scopes
+- singleton
+- prototype
+- request
+- session
+- application
+- websocket
 
+ https://www.baeldung.com/spring-bean-scopes
 
 
