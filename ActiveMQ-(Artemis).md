@@ -8,9 +8,12 @@ Pasos:
 1. Descargar la imagen
 docker pull qoricode/activemq-artemis
 2. Crear contenedor
-docker run qoricode/activemq-artemis --name artemis 
+run -d --name artemis -p 61617:61616 -p 8162:8161  qoricode/activemq-artemis
 3. Iniciar el contenedor
 docker start artemis
+
+Usuario: artemis
+Contraseña: simetraehcapa
 
 Si en dado caso no se tiene una interfaz, se puede utilizar la terminal en docker
 Pasos:
