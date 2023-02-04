@@ -2,16 +2,21 @@
 ### Distributed systems
 > CQRS (Command and Query Responsibility Segregation)
 
-The target of commands are alter information from tables and the querys are retrieve information from database.
+The target of commands is to alter information from tables and the queries retrieve data from the database.
 
 ### OOP
-
-### Java
-
+* Abstraction: This is the process to identify that many objects share the behavior and characteristic.
+* Inheritance: When you can extend from another class.
+* Encapsulation: This principle is applied when the language programming in the class public necessary information.
+* Polymorphism: When the child can change the behavior of the father.
 
 ### Principles
+Single responsibility: In some cases, the projects have a service in which there are many methods to implement different functionalities.
+Open and close: When there is a service has many methods doing different things maybe when you need to modify some method maybe happened something in other functionalities, is for that is important separate.
 
-**Got it from:** https://www.autentia.com/wp-content/uploads/libros/SoftwareDesign_PrincipiosyPatrones-Autentia.pdf
+
+
+**Got it from** https://www.autentia.com/wp-content/uploads/libros/SoftwareDesign_PrincipiosyPatrones-Autentia.pdf
 
 ### Spring
 > Spring Scopes
@@ -20,7 +25,7 @@ The target of commands are alter information from tables and the querys are retr
 - request
 - session
 - application
-- websocket
+- WebSocket
 
  https://www.baeldung.com/spring-bean-scopes
 
