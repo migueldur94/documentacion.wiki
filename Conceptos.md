@@ -4,7 +4,9 @@
 
 The target of commands are alter information from tables and the querys are retrieve information from database.
 
-### POO
+### OOP
+
+### Java
 > Collections
 * ArrayList: We use it when we are transport information, is important to know that if you know the size of the array, pass it by constructor Ejm: ArrayList list=new ArrayList<>(size);
 * LinkedList: We use it when we are removing information is faster than ArrayList, thanks use insert by order.
