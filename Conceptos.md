@@ -14,6 +14,9 @@ The target of commands is to alter information from tables and the queries retri
 Single responsibility: In some cases, the projects have a service in which there are many methods to implement different functionalities.
 Open and close: When there is a service has many methods doing different things maybe when you need to modify some method maybe happened something in other functionalities, is for that is important separate.
 
+### ConExpression
+https://docs.spring.io/spring-framework/docs/current/javadoc-api/org/springframework/scheduling/support/CronExpression.html
+
 
 
 **Got it from** https://www.autentia.com/wp-content/uploads/libros/SoftwareDesign_PrincipiosyPatrones-Autentia.pdf
