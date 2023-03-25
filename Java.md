@@ -40,17 +40,19 @@ class Person {
 Heap memory: This memory divide into two spaces. the nursery (or young space), contains new objects and the objects lived long, garbage runs a process called young collection and moves to the old space and when the old space becomes full garbage runs a process called an old collection. When an object is large and doesn't fit inside a TLA, they are allocated directly to the heap.
 
 **Got it from:** 
-https://docs.oracle.com/cd/E13150_01/jrockit_jvm/jrockit/geninfo/diagnos/garbage_collect.html#wp1085825
-https://www.baeldung.com/java-stack-heap
+- https://docs.oracle.com/cd/E13150_01/jrockit_jvm/jrockit/geninfo/diagnos/garbage_collect.html#wp1085825
+- https://www.baeldung.com/java-stack-heap
 
 > Operators
 - Arithmetic: +, -, *, /, %, ++, --
 - Logical: &&, ||, !
-- Bitwise: <<, >>, &, |, ^
+- Bitwise: <<, >>, &, |, ^, ~
 - Comparison: == , != , > , < , >= , <=
 - Assignment: =, +=, -=, *=, /=, %=, &=, |=, ^=, >>=, <<=
 
-**Got it from:** https://www.w3schools.com/java/java_operators.asp
+**Got it from:** 
+- https://www.w3schools.com/java/java_operators.asp
+- https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html
 
 ### Versión 8
 
