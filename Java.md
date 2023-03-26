@@ -43,6 +43,14 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 - https://docs.oracle.com/cd/E13150_01/jrockit_jvm/jrockit/geninfo/diagnos/garbage_collect.html#wp1085825
 - https://www.baeldung.com/java-stack-heap
 
+> Iterations
+- Buble Sort (O(n^2)): Need to iterate n^2 time to order the collection e.i: If there are 10 items, the program in a bad case is going to iterate 10*10 so 100 times.
+- Quick Sort (O(n(log n))): Divide the array in 2 and divide again every part in two and end start to order the items and join every piece i.e: If there are 10, in the bad case is going to iterate 40 times.
+
+### Review exam topics
+
+#### Working with Java data types
+
 > Operators
 - Arithmetic: +, -, *, /, %, ++, --
 - Logical: &&, ||, !
@@ -50,9 +58,9 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 - Comparison: == , != , > , < , >= , <=
 - Assignment: =, +=, -=, *=, /=, %=, &=, |=, ^=, >>=, <<=
 
-**Got it from:** 
-- https://www.w3schools.com/java/java_operators.asp
-- https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html
+[w3schools](https://www.w3schools.com/java/java_operators.asp)
+[docs.oracle](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html)
+
 
 > Data type values
 - byte (Byte): 8-bit
@@ -64,12 +72,8 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 - boolean (Boolean): true or false
 - char (Character): 16-bit
 
-**Got it from:** https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
-
-> Iterations
-- Buble Sort (O(n^2)): Need to iterate n^2 time to order the collection e.i: If there are 10 items, the program in a bad case is going to iterate 10*10 so 100 times.
-- Quick Sort (O(n(log n))): Divide the array in 2 and divide again every part in two and end start to order the items and join every piece i.e: If there are 10, in the bad case is going to iterate 40 times.
+[docs.oracle](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
 
 ### Versión 8
 
-**I got it from:** https://www.digitalocean.com/community/tutorials/java-8-features-with-examples
+[digitalocean](https://www.digitalocean.com/community/tutorials/java-8-features-with-examples)
