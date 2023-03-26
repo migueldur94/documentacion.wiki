@@ -50,7 +50,7 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 ### Review exam topics
 
 #### Working with Java data types
-
+_Use primitives and wrapper classes, including, operators, parentheses, type promotion and casting_
 > Operators
 - Arithmetic: +, -, *, /, %, ++, --
 - Logical: &&, ||, !
@@ -73,6 +73,90 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 - char (Character): 16-bit
 
 [docs.oracle](https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html)
+
+_Handle text using String and StringBuilder classes_
+
+_Use local variable type inference, including as lambda parameters_
+
+
+#### Controlling Program Flow
+_Create and use loops, if/else, and switch statements_
+
+#### Java Object-Oriented Approach
+_Declare and instantiate Java objects including nested class objects, and explain objects' lifecycles (including creation, dereferencing by reassignment, and garbage collection)_
+
+_Define and use fields and methods, including instance, static and overloaded methods_
+
+_Initialize objects and their members using instance and static initialiser statements and constructors_
+
+_Understand variable scopes, apply encapsulation and make objects immutable_
+
+_Create and use subclasses and superclasses, including abstract classes_
+
+_Utilize polymorphism and casting to call methods, differentiate object type versus reference type_
+
+_Create and use interfaces, identify functional interfaces, and utilize private, static, and default methods_
+
+_Create and use enumerations_
+
+#### Exception Handling
+_Handle exceptions using try/catch/finally clauses, try-with-resource, and multi-catch statements_
+
+_Create and use custom exceptions_
+
+#### Working with Arrays and Collections
+
+_Use generics, including wildcards_
+
+_Use a Java array and List, Set, Map and Deque collections, including convenience methods_
+
+_Sort collections and arrays using Comparator and Comparable interfaces_
+
+#### Working with Streams and Lambda expressions
+
+_Implement functional interfaces using lambda expressions, including interfaces from the java.util.function package_
+
+_Use Java Streams to filter, transform and process data_
+
+_Perform decomposition and reduction, including grouping and partitioning on sequential and parallel streams_
+
+#### Java Platform Module System
+
+_Deploy and execute modular applications, including automatic modules_
+
+_Declare, use, and expose modules, including the use of services_
+
+#### Concurrency
+
+_Create worker threads using Runnable and Callable, and manage concurrency using an ExecutorService and java.util.concurrent API_
+
+_Develop thread-safe code, using different locking mechanisms and java.util.concurrent API_
+
+#### Java I/O API
+
+_Read and write console and file data using I/O Streams_
+
+_Implement serialization and deserialization techniques on Java objects_
+
+_Handle file system objects using java.nio.file API_
+
+#### Secure Coding in Java SE Application
+
+_Develop code that mitigates security threats such as denial of service, code injection, input validation and ensure data integrity_
+
+_Secure resource access including filesystems, manage policies and execute privileged code_
+
+#### Database Applications with JDBC
+
+_Connect to and perform database SQL operations, process query results using JDBC API_
+
+#### Localization
+
+_Implement Localization using Locale, resource bundles, and Java APIs to parse and format messages, dates, and numbers_
+
+#### Annotations
+
+_Create, apply, and process annotations_
 
 ### Versión 8
 
