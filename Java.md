@@ -54,6 +54,22 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 - https://www.w3schools.com/java/java_operators.asp
 - https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html
 
+> Data type values
+- byte (Byte): 8-bit
+- short (Short): 16-bit
+- int (Int): 32-bit
+- long (Long): 64-bit
+- float (Float): 32-bit
+- double (Double): 64-bit
+- boolean (Boolean): true or false
+- char (Character): 16-bit
+
+**Got it from:** https://docs.oracle.com/javase/tutorial/java/nutsandbolts/datatypes.html
+
+> Iterations
+- Buble Sort (O(n^2)): Need to iterate n^2 time to order the collection e.i: If there are 10 items, the program in a bad case is going to iterate 10*10 so 100 times.
+- Quick Sort (O(n(log n))): Divide the array in 2 and divide again every part in two and end start to order the items and join every piece i.e: If there are 10, in the bad case is going to iterate 40 times.
+
 ### Versión 8
 
 **I got it from:** https://www.digitalocean.com/community/tutorials/java-8-features-with-examples
