@@ -47,6 +47,11 @@ Heap memory: This memory divide into two spaces. the nursery (or young space), c
 - Buble Sort (O(n^2)): Need to iterate n^2 time to order the collection e.i: If there are 10 items, the program in a bad case is going to iterate 10*10 so 100 times.
 - Quick Sort (O(n(log n))): Divide the array in 2 and divide again every part in two and end start to order the items and join every piece i.e: If there are 10, in the bad case is going to iterate 40 times.
 
+> Narrowing and Widening
+- Narrowing: This is when you assign a larger primitive data to a smaller one.
+- Widening: This is when you assign a smaller primitive data to a larger one.
+
+
 ### Review exam topics
 
 #### Working with Java data types
