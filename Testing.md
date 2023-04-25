@@ -7,3 +7,5 @@ Architecture testing
 Unit testing
 
 Integration testing
+
+Mutation testing
