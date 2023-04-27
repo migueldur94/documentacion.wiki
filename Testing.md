@@ -1,11 +1,13 @@
 
 
-Architecture testing
+> Architecture testing
 
 [archunit](https://www.archunit.org/getting-started)
 
-Unit testing
+> Unit testing
 
-Integration testing
+> Integration testing
 
-Mutation testing
+> Mutation testing
+
+[pitest](https://pitest.org/quickstart/maven/)
