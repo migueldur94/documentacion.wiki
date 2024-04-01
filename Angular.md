@@ -13,6 +13,22 @@ export class ExampleComponent {
   // Component logic here
 }
 ```
-*Got it from* https://chat.openai.com/
+**Got it from** https://chat.openai.com/
 
+**Attribute:** This directive changes the behavior or appearance of an element, component, or another directive.
 
+**Structural:** This one is used to remove or add elements from the DOM. There are some structural directives for default such as ngIf, ngFor, ngSwitch, and you can customize your structural directives.
+Example:
+```
+<div *ngIf="isVisible">Visible Content</div>
+
+<ul>
+  <li *ngFor="let item of items">{{ item }}</li>
+</ul>
+
+<div [ngSwitch]="value">
+  <div *ngSwitchCase="'case1'">Case 1</div>
+  <div *ngSwitchCase="'case2'">Case 2</div>
+  <div *ngSwitchDefault>Default Case</div>
+</div>
+```
