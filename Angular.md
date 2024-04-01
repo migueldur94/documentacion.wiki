@@ -1,8 +1,9 @@
 # Directives
-## Component: When you code @Component decorator and set the property selector, the value defined in the selector property will be the directive component.
+**Component:** When you code @Component decorator and set the property selector, the value defined in the selector property will be the directive component.
 Example:
-import { Component } from '@angular/core';
 
+```
+import { Component } from '@angular/core';
 @Component({
   selector: 'app-example',
   templateUrl: './example.component.html',
@@ -11,3 +12,7 @@ import { Component } from '@angular/core';
 export class ExampleComponent {
   // Component logic here
 }
+```
+
+
+
