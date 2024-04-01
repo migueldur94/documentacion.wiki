@@ -2,7 +2,7 @@
 **Component:** When you code @Component decorator and set the property selector, the value defined in the selector property will be the directive component.
 Example:
 
-```
+```js
 import { Component } from '@angular/core';
 @Component({
   selector: 'app-example',
@@ -19,7 +19,7 @@ export class ExampleComponent {
 
 **Structural:** This one is used to remove or add elements from the DOM. There are some structural directives for default such as ngIf, ngFor, ngSwitch, and you can customize your structural directives.
 Example:
-```
+```html
 <div *ngIf="isVisible">Visible Content</div>
 
 <ul>
