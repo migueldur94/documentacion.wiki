@@ -1,4 +1,4 @@
-# Directives
+### Directives
 **Component:** When you code @Component decorator and set the property selector, the value defined in the selector property will be the directive component.
 Example:
 
