@@ -21,6 +21,8 @@ _If for each object o1 of type S there is an object o2 of type T such that for a
 
 **Interface Segregation Principle:** This principle helps you to separate the messages(methods, functions) on different interfaces and don't delegate all the responsibilities to one interface.
 
+**Dependency Inversion Principle:** 
+
 **Got it from** https://www.autentia.com/wp-content/uploads/libros/SoftwareDesign_PrincipiosyPatrones-Autentia.pdf
 
 ### Spring
