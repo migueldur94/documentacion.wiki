@@ -17,7 +17,7 @@ export class ExampleComponent {
 
 **Attribute:** This directive changes the behavior or appearance of an element, component, or another directive.
 
-**Structural:** This one is used to remove or add elements from the DOM. There are some structural directives for default such as ngIf, ngFor, ngSwitch, and you can customize your structural directives.
+**Structural:** This one removes or adds elements from the DOM. There are some structural directives for default such as ngIf, ngFor, ngSwitch, and you can customize your structural directives.
 Example:
 ```html
 <div *ngIf="isVisible">Visible Content</div>
@@ -32,3 +32,6 @@ Example:
   <div *ngSwitchDefault>Default Case</div>
 </div>
 ```
+
+### Pipe
+It shows a text in different formats (dates, numbers, currencies...). If you want to customize it, you must implement the decorator @Pipe and add the class to the module, in the declarations list.
