@@ -33,5 +33,9 @@ Example:
 </div>
 ```
 
+**Customization:** You need to use the decorator @Directive, and add it in the declaration section defined in the module. 
+
 ### Pipe
-It shows a text in different formats (dates, numbers, currencies...). If you want to customize it, you must implement the decorator @Pipe and add the class to the module, in the declarations list.
+It shows a text in different formats (dates, numbers, currencies...). 
+
+**Customization:** If you want to customize it, you must implement the decorator @Pipe and add the class to the module, in the declarations list.
